@@ -1,14 +1,14 @@
-**Introduction**
+**Introduction:**
 Hi
 
-**Computational Approach**
+**Computational Approach:**
 Hi
 
-**Comparison with Known Results**
+**Comparison with Known Results:**
 Hi
 
-**Conclusion/Discussion**
+**Conclusion/Discussion:**
 Hi
 
-**References**
+**References:**
 Hi

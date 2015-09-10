@@ -1,9 +1,9 @@
-## Introduction
+### Introduction
 
-## Computational Approach
+### Computational Approach
 
-## Comparison with Known Results
+### Comparison with Known Results
 
-## Conclusion/Discussion
+### Conclusion/Discussion
 
-## References
+### References
